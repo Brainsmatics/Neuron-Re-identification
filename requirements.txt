@@ -1,0 +1,7 @@
+open-metric-learning
+torch
+pandas
+numpy
+matplotlib
+torchvision
+pytorch-metric-learning
